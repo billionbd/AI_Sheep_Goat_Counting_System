@@ -1,0 +1,1 @@
+Place your trained livestock YOLO weights here, e.g. livestock.pt. Update ai_backend/config.json model path. The default yolov8n.pt is downloaded automatically on first run and does not include a goat class.
